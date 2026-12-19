@@ -3,7 +3,6 @@ module test;
     initial
         $display ("Hello World !");
     
-    
 endmodule
 
 module full_add(a, b, cin, sum, cout);
@@ -24,4 +23,4 @@ module half_add(a, b, s, c);
     // gate_type instance_name(output, input1, input2);
     xor x1(s, a, b);
     and a1(c, a, b);
-endmodule
+endmodule 

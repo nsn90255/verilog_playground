@@ -1,3 +1,4 @@
 simulation
 *.dot
 *.png
+obj_dir
